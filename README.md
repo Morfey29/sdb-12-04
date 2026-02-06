@@ -48,7 +48,7 @@ HAVING
     COUNT(c.customer_id) > 300;
 ```
 
-![alt text](https://github.com/Morfey29/sdb-12-04/img/img1.png)
+![alt text](https://github.com/Morfey29/sdb-12-04/blob/main/img/img1.png)
 
 ### Задание 2
 
@@ -63,7 +63,7 @@ WHERE
     length > (SELECT AVG(length) FROM film);
 ```
 
-![alt text](https://github.com/Morfey29/sdb-12-04/img/img2.png)
+![alt text](https://github.com/Morfey29/sdb-12-04/blob/main/img/img2.png)
 
 ### Задание 3
 
@@ -83,7 +83,7 @@ ORDER BY
 LIMIT 1;
 ```
 
-![alt text](https://github.com/Morfey29/sdb-12-04/img/img3.png)
+![alt text](https://github.com/Morfey29/sdb-12-04/blob/main/img/img3.png)
 
 ## Дополнительные задания (со звёздочкой*)
 Эти задания дополнительные, то есть не обязательные к выполнению, и никак не повлияют на получение вами зачёта по этому домашнему заданию. Вы можете их выполнить, если хотите глубже шире разобраться в материале.
@@ -111,7 +111,7 @@ ORDER BY
     total_sales DESC;
 ```
 
-![alt text](https://github.com/Morfey29/sdb-12-04/img/img4.png)
+![alt text](https://github.com/Morfey29/sdb-12-04/blob/main/img/img4.png)
 
 ### Задание 5*
 
@@ -140,4 +140,4 @@ ORDER BY
     f.title;
 ```
 
-![alt text](https://github.com/Morfey29/sdb-12-04/img/img5.png)
+![alt text](https://github.com/Morfey29/sdb-12-04/blob/main/img/img5.png)
